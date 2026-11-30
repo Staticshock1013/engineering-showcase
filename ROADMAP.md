@@ -80,8 +80,9 @@ Playwright + TypeScript tests against the IT Service Desk Simulator (and Career 
 ## 6. TerraTrend Global — `projects/06-terratrend-global`
 
 Python + Streamlit + Plotly MVP for exploring environmental indicators with authenticated NASA MODIS
-samples. Built ahead of projects 1–5; status on `main` is **Verified MVP** (period-level samples,
-not annual or decision-ready products).
+samples. Built ahead of projects 1–5. Portfolio status on `main`: **Showcase ready / Verified MVP**
+(period-level samples only — not annual or decision-ready products). Resume lines:
+[`docs/resume-bullets.md`](projects/06-terratrend-global/docs/resume-bullets.md).
 
 - [x] Scaffold Streamlit app, indicator registry, labeled synthetic fixtures, statistics module, local run + CI tests
 - [x] Authenticated NASA CMR/Earthdata retrieval with credential-free cached outputs and provenance
@@ -90,7 +91,8 @@ not annual or decision-ready products).
 - [x] Six-city LST coverage map with honest verified / alternate-period / unavailable states
 - [x] Safe city comparison + CSV export gates (refuse mismatched product/period/method)
 - [x] Fixed-season NYC and London MOD13A2 DOY-177 series (descriptive slopes only; not annual trends)
-- [x] Methodology, limitations, architecture, demo walkthrough docs; `./test.sh` green
+- [x] Methodology, limitations, architecture, demo walkthrough docs; `./test.sh` green (52 passed)
+- [x] Portfolio README + resume-bullets polish for Space Apps / geospatial analytics showcasing
 - [ ] Complete contiguous annual MOD11A2 coverage before any annual-mean or multiyear-trend claims
 
 ## 7. quant-lab — `projects/07-quant-lab`
