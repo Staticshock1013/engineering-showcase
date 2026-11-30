@@ -3,6 +3,17 @@
 One entry per working day, newest first. Each entry lists what shipped, how it was verified, and what
 comes next.
 
+## 2026-11-30 — TerraTrend resume-showcase polish
+
+- Elevated TerraTrend project README to portfolio caliber: problem, impact bullets, mermaid
+  architecture, skills table, CI badge, technical challenges, scientific honesty, embedded media.
+- Added `projects/06-terratrend-global/docs/resume-bullets.md` with honest quantified lines (6
+  cities, MOD11A2/MOD13A2, 52 tests, fixed-season NDVI, Streamlit — no fabricated metrics).
+- Strengthened root README TerraTrend feature blurb + CI badge; aligned ROADMAP status to
+  **Showcase ready / Verified MVP**.
+- Verified: `cd projects/06-terratrend-global && ./test.sh` — 52 passed.
+- Next: keep annual/trend claims blocked until contiguous annual MOD11A2 coverage exists.
+
 ## 2026-11-25 — Job-ready portfolio + quant-lab on showcase path
 
 - Merged `main` (TerraTrend as project 6) into the quant-lab branch; renumbered quant-lab to

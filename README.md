@@ -33,15 +33,21 @@ pip install -e ".[dev]" && pytest -q && python examples/pdhl_demo/pdhl_backtest.
 
 ### TerraTrend Global
 
+[![TerraTrend checks](https://github.com/Staticshock1013/engineering-showcase/actions/workflows/terratrend.yml/badge.svg)](https://github.com/Staticshock1013/engineering-showcase/actions/workflows/terratrend.yml)
+
 [![TerraTrend dashboard overview](projects/06-terratrend-global/docs/media/dashboard-overview.webp)](projects/06-terratrend-global/)
 
-Streamlit dashboard over authenticated NASA MODIS samples (six cities), NDVI caches, and fixed-season series — period-level verified samples only (not annual means or decision-ready products).
+Scientifically honest geospatial MVP: authenticated NASA **MOD11A2 / MOD13A2** for **6 cities**,
+QC-gated HDF4 processing, provenance caches, fixed-season NDVI series, and a Streamlit UI that
+keeps synthetic fixtures visibly separate from verified samples. Period-level only — not annual
+means or decision-ready products. **52** pytest cases in CI.
 
-[Walkthrough video](projects/06-terratrend-global/docs/media/dashboard-walkthrough.mp4) · [Project README](projects/06-terratrend-global/)
+- [Project README](projects/06-terratrend-global/) · [Resume bullets](projects/06-terratrend-global/docs/resume-bullets.md)
+- [Walkthrough video](projects/06-terratrend-global/docs/media/dashboard-walkthrough.mp4)
 
 ```bash
 cd projects/06-terratrend-global && ./run-local.sh
-# or: ./test.sh
+# or: ./test.sh   # expect 52 passed
 ```
 
 ## Skills this repo demonstrates
