@@ -13,7 +13,7 @@ Two projects you can clone, run, and review today:
 | Project | What it proves | Status |
 |---------|----------------|--------|
 | **[quant-lab](projects/07-quant-lab/)** | Research discipline: pre-registered SPECs, no-lookahead backtests, explicit NQ costs, honest SPENT results | Showcase ready |
-| **[TerraTrend Global](projects/06-terratrend-global/)** | Geospatial data pipeline: authenticated NASA MODIS LST/NDVI, QC gates, Streamlit UI | Verified MVP |
+| **[TerraTrend Global](projects/06-terratrend-global/)** | Geospatial data pipeline: authenticated NASA MODIS LST/NDVI, QC gates, Streamlit UI | Showcase ready |
 
 ### quant-lab
 
@@ -33,10 +33,15 @@ pip install -e ".[dev]" && pytest -q && python examples/pdhl_demo/pdhl_backtest.
 
 ### TerraTrend Global
 
+[![TerraTrend dashboard overview](projects/06-terratrend-global/docs/media/dashboard-overview.webp)](projects/06-terratrend-global/)
+
 Streamlit dashboard over authenticated NASA MODIS samples (six cities), NDVI caches, and fixed-season series — period-level verified samples only (not annual means or decision-ready products).
 
+[Walkthrough video](projects/06-terratrend-global/docs/media/dashboard-walkthrough.mp4) · [Project README](projects/06-terratrend-global/)
+
 ```bash
-cd projects/06-terratrend-global && ./test.sh
+cd projects/06-terratrend-global && ./run-local.sh
+# or: ./test.sh
 ```
 
 ## Skills this repo demonstrates
@@ -58,7 +63,7 @@ cd projects/06-terratrend-global && ./test.sh
 | 3 | Cloud Infrastructure Monitor | Python, FastAPI, Docker, Linux, C++ probe | Planned | Cloud Support, IT Operations, Data Center Tech |
 | 4 | Security Operations Lab | Python, C++ log parser, Linux | Planned | SOC Trainee, Security Support |
 | 5 | QA Automation Testing Suite | Playwright, TypeScript, GitHub Actions | Planned | QA Intern, Junior QA Engineer |
-| 6 | **[TerraTrend Global](projects/06-terratrend-global/)** | Python, Streamlit, Plotly, NASA MODIS | **Verified MVP** | Data / Python, Geospatial, Climate tech |
+| 6 | **[TerraTrend Global](projects/06-terratrend-global/)** | Python, Streamlit, Plotly, NASA MODIS | **Showcase ready** | Data / Python, Geospatial, Climate tech |
 | 7 | **[quant-lab](projects/07-quant-lab/)** | Python, pandas, scikit-learn | **Showcase ready** | ML Engineer, Quant Research |
 
 Also featured (separate repo): **Career Intelligence OS** — AI-assisted career planning (TypeScript).
